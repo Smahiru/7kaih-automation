@@ -1,0 +1,231 @@
+{
+  "pengaturan": {
+    "libur_panjang_mulai": "2026-06-20",
+    "libur_panjang_selesai": "2026-07-15",
+    "bangun_mulai": "04:50",
+    "bangun_selesai": "05:15",
+    "aktivitas_bangun": "shalat subuh",
+    "tidur_mulai": "21:35",
+    "tidur_selesai": "22:20"
+  },
+  "ibadah": {
+    "mode": "islam",
+    "subuh": "Ya",
+    "dzuhur": "Ya",
+    "ashar": "Ya",
+    "maghrib": "Ya",
+    "isya": "Ya",
+    "keterangan": "-",
+    "non_islam": {
+      "kegiatan": "Berdoa dan membaca kitab suci",
+      "deskripsi": "Melaksanakan ibadah harian dengan khusyuk"
+    }
+  },
+  "jurusan_aktif": "umum",
+  "preset_materi": {
+    "umum": [
+      {
+        "hari": "semua",
+        "kegiatan": "Literasi Bacaan & Artikel",
+        "hasil": "menambah wawasan umum dan merangkum poin penting bacaan"
+      },
+      {
+        "hari": "semua",
+        "kegiatan": "Bahasa Inggris Praktis",
+        "hasil": "melatih kosakata baru dan pemahaman teks bacaan"
+      },
+      {
+        "hari": "semua",
+        "kegiatan": "Pengolahan Data & Spreadsheet",
+        "hasil": "memahami penggunaan rumus dasar untuk merapikan data"
+      },
+      {
+        "hari": "semua",
+        "kegiatan": "Manajemen Waktu & Produktivitas",
+        "hasil": "menyusun prioritas tugas harian agar lebih teratur"
+      },
+      {
+        "hari": "semua",
+        "kegiatan": "Komunikasi Efektif",
+        "hasil": "memahami teknik penyampaian ide yang jelas dan sopan"
+      },
+      {
+        "hari": "semua",
+        "kegiatan": "Review Materi Sekolah",
+        "hasil": "mengulas kembali catatan pelajaran hari ini"
+      }
+    ],
+    "it": [
+      {
+        "hari": "semua",
+        "kegiatan": "Pemrograman Web",
+        "hasil": "memahami konsep HTML dan CSS dasar"
+      },
+      {
+        "hari": "semua",
+        "kegiatan": "Jaringan Komputer",
+        "hasil": "memahami topologi dan pengalamatan jaringan"
+      },
+      {
+        "hari": "semua",
+        "kegiatan": "Basis Data",
+        "hasil": "memahami query SQL dasar"
+      },
+      {
+        "hari": "semua",
+        "kegiatan": "Sistem Operasi",
+        "hasil": "memahami manajemen file dan permission Linux"
+      },
+      {
+        "hari": "semua",
+        "kegiatan": "Pemrograman Python",
+        "hasil": "memahami struktur fungsi dan perulangan"
+      },
+      {
+        "hari": "semua",
+        "kegiatan": "Keamanan Jaringan",
+        "hasil": "memahami konsep dasar firewall"
+      }
+    ],
+    "bisnis": [
+      {
+        "hari": "semua",
+        "kegiatan": "Akuntansi Dasar",
+        "hasil": "memahami pencatatan transaksi dan jurnal umum"
+      },
+      {
+        "hari": "semua",
+        "kegiatan": "Administrasi Perkantoran",
+        "hasil": "memahami tata kelola arsip dan korespondensi"
+      },
+      {
+        "hari": "semua",
+        "kegiatan": "Pemasaran Digital",
+        "hasil": "memahami strategi promosi produk melalui media sosial"
+      },
+      {
+        "hari": "semua",
+        "kegiatan": "Kewirausahaan",
+        "hasil": "memahami analisis peluang usaha dan perhitungan modal"
+      },
+      {
+        "hari": "semua",
+        "kegiatan": "Layanan Pelanggan",
+        "hasil": "memahami etika komunikasi dan penanganan keluhan"
+      }
+    ],
+    "kreatif": [
+      {
+        "hari": "semua",
+        "kegiatan": "Desain Grafis Dasar",
+        "hasil": "memahami komposisi warna, tipografi, dan tata letak"
+      },
+      {
+        "hari": "semua",
+        "kegiatan": "Produksi & Proses Kreatif",
+        "hasil": "memahami tahapan perencanaan hingga penyelesaian karya"
+      },
+      {
+        "hari": "semua",
+        "kegiatan": "Analisis Tren Industri",
+        "hasil": "mengamati referensi karya terkini sesuai bidang keahlian"
+      },
+      {
+        "hari": "semua",
+        "kegiatan": "Kewirausahaan Kreatif",
+        "hasil": "memahami cara mengemas nilai jual produk kreatif"
+      }
+    ]
+  },
+  "daftar_olahraga": [
+    {
+      "hari": "sekolah",
+      "nama": "jalan ke sekolah",
+      "mulai": "06:45",
+      "berakhir": "06:55"
+    },
+    {
+      "hari": "semua",
+      "nama": "senam pagi",
+      "mulai": "06:30",
+      "berakhir": "06:50"
+    },
+    {
+      "hari": "semua",
+      "nama": "lari ringan",
+      "mulai": "06:00",
+      "berakhir": "06:20"
+    },
+    {
+      "hari": "semua",
+      "nama": "push up dan sit up",
+      "mulai": "06:15",
+      "berakhir": "06:30"
+    },
+    {
+      "hari": "libur",
+      "nama": "bersepeda santai",
+      "mulai": "06:30",
+      "berakhir": "07:30"
+    }
+  ],
+  "daftar_makan": [
+    {
+      "hari": "sekolah",
+      "pagi": "nasi putih, telur goreng",
+      "siang": "MBG",
+      "sore": "nasi, ayam goreng"
+    },
+    {
+      "hari": "sekolah",
+      "pagi": "roti, susu",
+      "siang": "MBG",
+      "sore": "nasi, tempe goreng"
+    },
+    {
+      "hari": "semua",
+      "pagi": "nasi goreng",
+      "siang": "nasi, ayam goreng",
+      "sore": "mie goreng"
+    },
+    {
+      "hari": "semua",
+      "pagi": "nasi tempe goreng",
+      "siang": "nasi, ayam goreng",
+      "sore": "nasi, tempe telur"
+    },
+    {
+      "hari": "libur",
+      "pagi": "bubur ayam",
+      "siang": "sayur sop, tempe",
+      "sore": "nasi goreng"
+    }
+  ],
+  "daftar_bermasyarakat": [
+    {
+      "hari": "sekolah",
+      "kegiatan": "bersekolah",
+      "perasaan": "normal, belajar dan bertemu teman"
+    },
+    {
+      "hari": "semua",
+      "kegiatan": "kerja bakti lingkungan",
+      "perasaan": "puas karena lingkungan jadi bersih"
+    },
+    {
+      "hari": "libur",
+      "kegiatan": "membantu orang tua",
+      "perasaan": "senang bisa membantu keluarga"
+    },
+    {
+      "hari": "libur",
+      "kegiatan": "mengikuti kegiatan RT",
+      "perasaan": "merasa lebih dekat dengan tetangga"
+    },
+    {
+      "hari": "libur",
+      "kegiatan": "olahraga bersama teman",
+      "perasaan": "senang bisa bersosialisasi dan sehat"
+    }
+  ]
+}

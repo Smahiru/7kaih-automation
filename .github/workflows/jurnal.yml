@@ -1,0 +1,50 @@
+name: 7KAIH Daily Journal Automation
+
+on:
+  schedule:
+    - cron: '15 13 * * *' # 20:15 WIB (13:15 UTC)
+    - cron: '0 2 1 * *'   # Monthly keep-alive (09:00 WIB on the 1st)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  submit-journal:
+    if: github.event.schedule != '0 2 1 * *'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Execute journal automation
+        env:
+          USERNAME_KAIH: ${{ secrets.USERNAME_KAIH }}
+          PASSWORD_KAIH: ${{ secrets.PASSWORD_KAIH }}
+          ID_KAIH: ${{ secrets.ID_KAIH }}
+        run: python testkaih.py
+
+  keep-alive:
+    if: github.event.schedule == '0 2 1 * *'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update keep-alive timestamp
+        run: |
+          date -u +"%Y-%m-%dT%H:%M:%SZ" > .keepalive
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .keepalive
+          git commit -m "chore: keep scheduled workflow active [skip ci]" || exit 0
+          git push
